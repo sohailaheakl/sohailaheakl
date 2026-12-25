@@ -1,5 +1,6 @@
 <h1 align="center">Hi, I'm Sohaila 👋</h1>
 <p align="center">Computer Science student · Data Analysis & BI · AI interests</p>
+<p align="center">🐾 &nbsp; 🐾 &nbsp; 🐾</p>
 
 <p align="center">
   My main focus is data analysis: preparing data, building dashboards, and making trends easier to understand. I'm also interested in AI and how it can help solve practical problems.
@@ -34,9 +35,26 @@
 
 ## Tools and technologies
 
-**Data & BI:** Power BI · Power Query · DAX · Excel · Data modeling · KPI dashboards
+<p>
+  <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" alt="Power BI" />
+  <img src="https://img.shields.io/badge/Power_Query-217346?style=for-the-badge&logo=microsoftpowerpoint&logoColor=white" alt="Power Query" />
+  <img src="https://img.shields.io/badge/DAX-0078D4?style=for-the-badge&logo=microsoft&logoColor=white" alt="DAX" />
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel" />
+  <img src="https://img.shields.io/badge/Data_Analysis-6A5ACD?style=for-the-badge&logo=databricks&logoColor=white" alt="Data Analysis" />
+</p>
 
-**Programming & web:** C++ · Java · JavaScript · PHP · HTML · CSS · MySQL
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
+</p>
+
+<p>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+</p>
 
 **Interest area:** Artificial intelligence and practical data applications
 
