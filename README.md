@@ -1,6 +1,5 @@
 <h1 align="center">Hi, I'm Sohaila 👋</h1>
 <p align="center">Computer Science student · Data Analysis & BI · AI interests</p>
-<p align="center">🐾 &nbsp; 🐾 &nbsp; 🐾</p>
 
 <p align="center">
   My main focus is data analysis: preparing data, building dashboards, and making trends easier to understand. I'm also interested in AI and how it can help solve practical problems.
